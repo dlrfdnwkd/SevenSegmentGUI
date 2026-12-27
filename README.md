@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" alt="7세그먼트 표시기. 논리 게이트로 숫자를 켜는 화면. Java · JavaFX" width="100%">
+</picture>
+
 # 7세그먼트 표시기
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaFX](https://img.shields.io/badge/JavaFX-4B5563?style=flat-square)
